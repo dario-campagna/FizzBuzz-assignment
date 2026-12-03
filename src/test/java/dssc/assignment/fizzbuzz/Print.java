@@ -10,7 +10,6 @@ import static org.assertj.core.api.Assertions.assertThat;
 public class Print {
 
     private static final String FIZZBUZZES_1_TO_15 = "1, 2, Fizz, 4, Buzz, Fizz, 7, 8, Fizz, Buzz, 11, Fizz, 13, 14, FizzBuzz";
-    private static final PrintStream STDOUT = System.out;
 
     @Test
     void numbers_from_1_to_100() {
